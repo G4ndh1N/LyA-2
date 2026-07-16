@@ -1,0 +1,17 @@
+; ISAIS NAVA GANDHI ANTONIO 
+.MODEL SMALL
+.STACK 
+.DATA 
+a dw 2
+b dw 3
+.CODE 
+MOV AX,@data 
+MOV DS, AX 
+MOV AX, a
+MOV BX, b
+ADD AX,BX
+
+
+ MOV AX,4C00h 
+int 21h 
+ end

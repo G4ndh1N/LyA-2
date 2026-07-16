@@ -29,7 +29,7 @@ public class Nodo {
         this.dato = dato;
     } //Constructor
 
-    public Nodo(Nodo izquierdo, String dato, Nodo derecho) {
+    public Nodo(Nodo derecho, String dato, Nodo izquierdo) {
         this.dato = dato;
         this.izquierdo = izquierdo;
         this.derecho = derecho;
@@ -82,10 +82,8 @@ public class Nodo {
     public String getLugar() {
         return lugar;
     }
-
-    public void setLugar(String lugar) {
+    
+    public void setLugar(String lugar){
         this.lugar = lugar;
     }
-            
-    
 }
