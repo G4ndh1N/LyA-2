@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/04/30 10:05:42.000.275,=C:\Users\gandh\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/07/17 11:28:50.000.627,=C:\Users\gandh\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/07/17 11:31:11.000.860,C:\Users\gandh\Documents\Embarcadero\Studio\Projects\Unit1.pas=C:\Users\gandh\Documents\tarea\tec\LyA 2\PROYECTO HIBRIDO MULTIPLATAFORMA\FORMULARIO\Forma_Principal.pas</Transaction>
+    <Transaction>2026/07/17 11:31:11.000.860,C:\Users\gandh\Documents\Embarcadero\Studio\Projects\Unit1.dfm=C:\Users\gandh\Documents\tarea\tec\LyA 2\PROYECTO HIBRIDO MULTIPLATAFORMA\FORMULARIO\Forma_Principal.dfm</Transaction>
+    <Transaction>2026/07/17 11:32:06.000.145,C:\Users\gandh\Documents\Embarcadero\Studio\Projects\Project1.dproj=C:\Users\gandh\Documents\tarea\tec\LyA 2\PROYECTO HIBRIDO MULTIPLATAFORMA\ProjectoMultiplataforma.dproj</Transaction>
+    <Transaction>2026/07/17 11:53:26.690,=C:\Users\gandh\Documents\tarea\tec\LyA 2\PROYECTO HIBRIDO MULTIPLATAFORMA\Unit1.pas</Transaction>
+    <Transaction>2026/07/17 11:55:44.120,C:\Users\gandh\Documents\tarea\tec\LyA 2\PROYECTO HIBRIDO MULTIPLATAFORMA\FORMULARIO\Forma_LCD.pas=C:\Users\gandh\Documents\tarea\tec\LyA 2\PROYECTO HIBRIDO MULTIPLATAFORMA\Unit1.pas</Transaction>
+    <Transaction>2026/07/17 11:55:44.121,C:\Users\gandh\Documents\tarea\tec\LyA 2\PROYECTO HIBRIDO MULTIPLATAFORMA\FORMULARIO\Forma_LCD.dfm=C:\Users\gandh\Documents\tarea\tec\LyA 2\PROYECTO HIBRIDO MULTIPLATAFORMA\Unit1.dfm</Transaction>
+  </Transactions>
+</BorlandProject>
